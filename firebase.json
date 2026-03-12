@@ -1,0 +1,78 @@
+{
+    "hosting": {
+        "public": "build/web",
+        "ignore": [
+            "firebase.json",
+            "**/.git",
+            "**/.DS_Store",
+            "**/node_modules/**"
+        ],
+        "rewrites": [
+            {
+                "source": "**",
+                "destination": "/index.html"
+            }
+        ],
+        "headers": [
+            {
+                "source": "/index.html",
+                "headers": [
+                    {
+                        "key": "Cache-Control",
+                        "value": "no-cache, no-store, must-revalidate"
+                    }
+                ]
+            },
+            {
+                "source": "/flutter_bootstrap.js",
+                "headers": [
+                    {
+                        "key": "Cache-Control",
+                        "value": "no-cache, no-store, must-revalidate"
+                    }
+                ]
+            },
+            {
+                "source": "/flutter_service_worker.js",
+                "headers": [
+                    {
+                        "key": "Cache-Control",
+                        "value": "no-cache, no-store, must-revalidate"
+                    }
+                ]
+            },
+            {
+                "source": "/main.dart.js",
+                "headers": [
+                    {
+                        "key": "Cache-Control",
+                        "value": "no-cache, no-store, must-revalidate"
+                    }
+                ]
+            }
+        ]
+    },
+    "flutter": {
+        "platforms": {
+            "android": {
+                "default": {
+                    "projectId": "aqoode-14731",
+                    "appId": "1:447112102854:android:be0d3943c5b12f405fa8c7",
+                    "fileOutput": "android/app/google-services.json"
+                }
+            },
+            "dart": {
+                "lib/firebase_options.dart": {
+                    "projectId": "aqoode-14731",
+                    "configurations": {
+                        "android": "1:447112102854:android:be0d3943c5b12f405fa8c7",
+                        "ios": "1:447112102854:ios:916b772dcd4e383b5fa8c7",
+                        "macos": "1:447112102854:ios:9c22a212022961d45fa8c7",
+                        "web": "1:447112102854:web:e7801278d89179065fa8c7",
+                        "windows": "1:447112102854:web:8ef5e3f852f277cc5fa8c7"
+                    }
+                }
+            }
+        }
+    }
+}

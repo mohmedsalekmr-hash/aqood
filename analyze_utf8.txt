@@ -1,0 +1,27 @@
+﻿Analyzing flutter _app...                                       
+
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\premium_widgets.dart:25:48 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\premium_widgets.dart:28:33 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\premium_widgets.dart:67:41 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\premium_widgets.dart:79:35 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\premium_widgets.dart:98:37 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\premium_widgets.dart:137:32 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\core\widgets\unified_dashboard_components.dart:53:39 - deprecated_member_use
+   info - Don't invoke 'print' in production code - lib\features\auth\data\auth_repository.dart:69:9 - avoid_print
+warning - Unused import: 'package:aqdood/features/transactions/data/transaction_repository.dart' - lib\features\dashboard\presentation\customer_dashboard_screen.dart:8:8 - unused_import
+warning - Unused import: 'package:aqdood/features/transactions/data/transaction_repository.dart' - lib\features\dashboard\presentation\merchant_dashboard_screen.dart:13:8 - unused_import
+warning - Unused import: 'package:aqdood/features/auth/domain/user_profile.dart' - lib\features\transactions\data\transaction_repository.dart:2:8 - unused_import
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\transactions\domain\transaction_model.dart:22:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\transactions\domain\transaction_model.dart:23:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\transactions\domain\transaction_model.dart:24:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\transactions\domain\transaction_model.dart:27:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\transactions\domain\transaction_model.dart:28:6 - invalid_annotation_target
+warning - The annotation 'JsonKey.new' can only be used on fields or getters - lib\features\transactions\domain\transaction_model.dart:29:6 - invalid_annotation_target
+warning - Unused import: 'package:aqdood/core/widgets/premium_widgets.dart' - lib\features\transactions\presentation\create_transaction_screen.dart:4:8 - unused_import
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\transactions\presentation\create_transaction_screen.dart:89:51 - deprecated_member_use
+   info - 'withOpacity' is deprecated and shouldn't be used. Use .withValues() to avoid precision loss - lib\features\transactions\presentation\pending_approvals_screen.dart:36:49 - deprecated_member_use
+  error - The getter 'primaryGreen' isn't defined for the type 'AppTheme' - lib\features\transactions\presentation\pending_approvals_screen.dart:69:65 - undefined_getter
+  error - The argument type 'int' can't be assigned to the parameter type 'double'.  - lib\features\transactions\presentation\record_transaction_screen.dart:35:17 - argument_type_not_assignable
+warning - Unused import: 'package:aqdood/features/transactions/data/transaction_repository.dart' - lib\features\transactions\presentation\state\transaction_notifier.dart:5:8 - unused_import
+warning - Unused import: 'package:aqdood/features/transactions/domain/transaction_model.dart' - lib\features\transactions\presentation\state\transaction_notifier.dart:6:8 - unused_import
+
